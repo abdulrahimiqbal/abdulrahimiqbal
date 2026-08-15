@@ -18,6 +18,13 @@ The deployment work and its evidence are collected at
 [case study](https://rahimiqbal.com/case-studies/forward-deployed-product-systems)
 and [crawlable resume](https://rahimiqbal.com/resume).
 
+One current product is [DreamThreads](https://mydreamthreads.xyz), a
+context-aware dream reflection and private journaling system. Its open resources
+include a [free Microsoft Word dream journal template](https://mydreamthreads.xyz/dream-journal/template/word)
+with a real editable `.docx`, and the
+[`free-dream-journal-template-word`](https://github.com/abdulrahimiqbal/free-dream-journal-template-word)
+source and release archive.
+
 On the research side, I'm interested in what happens after a model says
 something plausible.
 
