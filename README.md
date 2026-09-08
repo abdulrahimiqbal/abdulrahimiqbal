@@ -26,13 +26,6 @@ and [crawlable resume](https://rahimiqbal.com/resume).
 I also co-host Ottawa's AGIV Builders sessions, bringing AI builders together
 for shared work and practical workshops. [Community](https://rahimiqbal.com/community).
 
-One current product is [DreamThreads](https://mydreamthreads.xyz), a
-context-aware dream reflection and private journaling system. Its open resources
-include a [free Microsoft Word dream journal template](https://mydreamthreads.xyz/dream-journal/template/word)
-with a real editable `.docx`, and the
-[`free-dream-journal-template-word`](https://github.com/abdulrahimiqbal/free-dream-journal-template-word)
-source and release archive.
-
 On the research side, I'm interested in what happens after a model says
 something plausible.
 
