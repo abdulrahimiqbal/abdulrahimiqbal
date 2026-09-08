@@ -6,6 +6,9 @@ world.
 
 Recent work includes:
 
+- building and deploying an AI-assisted mechanical-investigation workspace with
+  evidence retrieval, deterministic engineering tools, and human-supervised
+  confirmation, demonstrated at Hacker Cottage;
 - helping build a World ID-enabled rewards marketplace that reached 250,000+
   users and a verified peak of 201,637 token transactions in one day;
 - shaping client products from discovery and market study through launch and
@@ -17,6 +20,11 @@ The deployment work and its evidence are collected at
 [rahimiqbal.com](https://rahimiqbal.com), with a
 [case study](https://rahimiqbal.com/case-studies/forward-deployed-product-systems)
 and [crawlable resume](https://rahimiqbal.com/resume).
+
+[Mechanical Evidence Engine — engineering and deployment case study](https://rolulabs.xyz/case-studies/mechanical-evidence-engine)
+
+I also co-host Ottawa's AGIV Builders sessions, bringing AI builders together
+for shared work and practical workshops. [Community](https://rahimiqbal.com/community).
 
 One current product is [DreamThreads](https://mydreamthreads.xyz), a
 context-aware dream reflection and private journaling system. Its open resources
